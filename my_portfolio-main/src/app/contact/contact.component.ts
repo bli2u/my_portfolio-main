@@ -116,14 +116,14 @@ export class ContactComponent {
     this.callStatus = 'sending';
     try {
       await emailjs.send(
-        'service_dk1lp48',
-        'template_dthpxih',
+        'service_n7ma8w9',
+        'template_pds6z1m',
         {
           name:    this.callForm.name,
           email:   this.callForm.email,
           message: `Meeting request on ${this.selectedDateLabel()} at ${this.selectedSlot()}`,
         },
-        'gYemZgETi5t1YoxIb'
+        'Kj27oBu-H0ut0dHtf'
       );
       this.callStatus = 'success';
     } catch {
@@ -140,8 +140,8 @@ export class ContactComponent {
     this.msgStatus = 'sending';
     try {
       await emailjs.send(
-        'service_dk1lp48',
-        'template_dthpxih',
+        'service_n7ma8w9',
+        'template_pds6z1m',
         {
           name:    this.msgForm.name,
           email:   this.msgForm.email,
@@ -149,7 +149,7 @@ export class ContactComponent {
             (this.msgForm.phone ? `\n\nPhone: ${this.msgForm.phone}` : '') +
             (this.msgForm.whatsapp ? '\nWhatsApp: Yes' : ''),
         },
-        'gYemZgETi5t1YoxIb'
+        'Kj27oBu-H0ut0dHtf'
       );
       this.msgStatus = 'success';
     } catch {
