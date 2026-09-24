@@ -1,4 +1,5 @@
 {
+  "outputDirectory": "dist/portfolio/browser",
   "crons": [
     {
       "path": "/api/ping",
